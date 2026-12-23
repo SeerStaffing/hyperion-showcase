@@ -16,7 +16,7 @@ How it does that is private. This page covers how every change is tested and shi
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/SeerStaffing/SeerStaffing/stats/hyperion-dark.svg">
-  <img src="https://raw.githubusercontent.com/SeerStaffing/SeerStaffing/stats/hyperion-light.svg" width="800" alt="Totals from the private Hyperion repository: commits, merged pull requests, automated tests and CI pipeline runs, with a chart of test growth since August 2026">
+  <img src="https://raw.githubusercontent.com/SeerStaffing/SeerStaffing/stats/hyperion-light.svg" width="100%" alt="Totals from the private Hyperion repository: commits, merged pull requests, automated tests and CI pipeline runs, with a chart of test growth since August 2026">
 </picture>
 </p>
 
@@ -25,7 +25,7 @@ How it does that is private. This page covers how every change is tested and shi
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/pipeline-dark.svg">
-  <img src="assets/pipeline-light.svg" width="800" alt="Pull request, then six required checks, then approval, then automatic deployment. The checks are code quality, automated tests, regression tests, vulnerability scan, locked versions and a full web build.">
+  <img src="assets/pipeline-light.svg" width="100%" alt="Pull request, then six required checks, then approval, then automatic deployment. The checks are code quality, automated tests, regression tests, vulnerability scan, locked versions and a full web build.">
 </picture>
 </p>
 
@@ -41,7 +41,7 @@ I work in healthcare infrastructure, where nothing changes without approval and 
 <p>
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/gates-dark.svg">
-  <img src="assets/gates-light.svg" width="800" alt="The client signs consent before uploading anything. Only tax rules a professional has signed off are used. A CPA or enrolled agent checks and signs. The client sees the return before it's filed.">
+  <img src="assets/gates-light.svg" width="100%" alt="The client signs consent before uploading anything. Only tax rules a professional has signed off are used. A CPA or enrolled agent checks and signs. The client sees the return before it's filed.">
 </picture>
 </p>
 
