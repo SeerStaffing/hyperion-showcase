@@ -29,7 +29,7 @@ How it does that is private. This page covers how every change is tested and shi
 </picture>
 </p>
 
-I work in healthcare infrastructure, where nothing changes without approval and a record. Hyperion runs on the same discipline, automated with CI/CD. It has already caught more than 135 failing builds before they could ship.
+I work in healthcare infrastructure, where nothing changes without approval and a record. Hyperion runs on the same discipline, automated with CI/CD. It has already stopped more than 120 failing builds before they reached the main branch.
 
 - **The main branch is locked.** The only way in is a pull request that passes every required check. That applies to me and to the AI coding agents I build with.
 - **Security is part of the build.** Key dependencies are locked to exact, verified versions, and every change is scanned for known vulnerabilities. Any exception needs my approval and a tracking issue.
